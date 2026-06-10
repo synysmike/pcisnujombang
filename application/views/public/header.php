@@ -84,6 +84,8 @@
 							<li><a href="#service-sec">Visi/Misi</a></li>
 							<li><a href="#blog-sec">Berita</a></li>
 							<li><a href="#galls-sec">Galeri</a></li>
+							<li><a target="_blank" href="https://taplink.cc/pusatlayananisnujombang">Layanan Administrasi ISNU</a></li>
+
 							<?php
 									if ($this->session->userdata('user_id')):
 							?>
