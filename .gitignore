@@ -1,0 +1,23 @@
+# Local / Docker — not needed on shared hosting
+Dockerfile
+docker-compose.yml
+docker/
+.devcontainer/
+.dockerignore
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Runtime files
+application/sessions/*
+!application/sessions/index.html
+application/logs/*
+!application/logs/index.html
+application/cache/*
+!application/cache/index.html
+
+# OS / editor leftovers
+.DS_Store
+Thumbs.db
+*.swp

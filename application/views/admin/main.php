@@ -36,6 +36,27 @@
 	<!-- <link rel="stylesheet" href="<?php echo base_url(); ?>assets/admin/css/custom.css"> -->
 	<link rel="stylesheet" href="<?php echo base_url(); ?>assets/admin/css/style.css">
 	<link rel="stylesheet" href="<?php echo base_url(); ?>assets/admin/css/components.css">
+	<style>
+		.layout-page {
+			display: flex;
+			flex-direction: column;
+			min-height: 100vh;
+		}
+
+		.layout-page > .main-content {
+			flex: 1 0 auto;
+			display: flow-root;
+		}
+
+		.layout-page > .main-footer {
+			flex: 0 0 auto;
+			display: block;
+			clear: both;
+			margin-top: auto;
+			position: relative;
+			z-index: 2;
+		}
+	</style>
 </head>
 
 <body class="sidebar-mini">
@@ -55,19 +76,14 @@
 					<?php $ct = $ct;
 					$this->load->view($ct); ?>
 				</div>
-				<footer class="content-footer footer bg-footer-theme">
-					<div class="container-xxl">
-						<div
-							class="footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
-							<div class="text-body">
-								©
-								<script>
-									document.write(new Date().getFullYear());
-								</script>
-								, made with ❤️ by
-								<a href="https://github.com/synysmike/" target="_blank" class="footer-link">Ir.Teguh</a>
-							</div>
-						</div>
+				<footer class="main-footer">
+					<div class="footer-left">
+						©
+						<script>
+							document.write(new Date().getFullYear());
+						</script>
+						, made with ❤️ by
+						<a href="https://github.com/synysmike/" target="_blank">Ir.Teguh</a>
 					</div>
 				</footer>
 				<!-- / Footer -->

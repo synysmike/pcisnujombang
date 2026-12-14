@@ -71,36 +71,27 @@
 						</div>
 					</div>
 					<nav class="main-menu d-none d-lg-block">
+						<?php
+						$seg = (string) $this->uri->segment(1);
+						$on_home = ($seg === '' || $seg === 'home');
+						$home = rtrim(base_url(), '/') . '/';
+						$section = function ($id) use ($on_home, $home) {
+							return $on_home ? '#' . $id : $home . '#' . $id;
+						};
+						?>
 						<ul>
-							<li class="menu-item-has-children">
-								<a href="<?php echo base_url() . 'home' ?>">Home</a>
-								<ul class="mega-menu mega-menu-content">
-								</ul>
-								<?php $seg =  $this->uri->segment(1);
-								// echo $seg;
-								if ($seg == "" or $seg == "home") {
-								?>
-									<!-- <li><a href="#about-sec">About Us</a></li> -->
-							<li><a href="#service-sec">Visi/Misi</a></li>
-							<li><a href="#blog-sec">Berita</a></li>
-							<li><a href="#galls-sec">Galeri</a></li>
+							<li><a href="<?php echo $home; ?>">Home</a></li>
+							<li><a href="<?php echo $section('service-sec'); ?>">Visi/Misi</a></li>
+							<li><a href="<?php echo $section('blog-sec'); ?>">Berita</a></li>
+							<li><a href="<?php echo $section('galls-sec'); ?>">Galeri</a></li>
 							<li><a target="_blank" href="https://taplink.cc/pusatlayananisnujombang">Layanan Administrasi ISNU</a></li>
-
-							<?php
-									if ($this->session->userdata('user_id')):
-							?>
+							<?php if ($this->session->userdata('user_id')): ?>
 								<li><a href="<?php echo site_url('logout'); ?>">Logout</a></li>
 							<?php else: ?>
 								<li>
-									<a href="<?php echo base_url() . 'registrasi' ?>" class="th-btn style2"><span class="btn-icon"><i class="far fa-plus"></i></span><span class="btn-text">Registrasi Anggota</span></a>
+									<a href="<?php echo base_url('registrasi'); ?>" class="th-btn style2"><span class="btn-icon"><i class="far fa-plus"></i></span><span class="btn-text">Registrasi Anggota</span></a>
 								</li>
-						<?php
-									endif;
-								} else {
-									echo "";
-								}
-						?>
-						</li>
+							<?php endif; ?>
 						</ul>
 					</nav>
 					<!-- <p class="header-notice"><img class="me-1" src="<?php echo base_url(); ?>assets/public/assets/img/icon/heart-icon.svg" alt="img">Are you ready to help them? Let’s become a volunteers...</p> -->
@@ -111,8 +102,7 @@
 						<span class="badge">5</span>
 						<i class="fa-regular fa-cart-shopping"></i>
 					</button> -->
-					<!-- <a href="contact.html" class="th-btn style3 d-lg-block d-none"><i class="fas fa-heart me-2"></i> Donate Now</a>
-					<button type="button" class="icon-btn th-menu-toggle d-lg-none"><i class="far fa-bars"></i></button> -->
+					<button type="button" class="icon-btn th-menu-toggle d-lg-none"><i class="far fa-bars"></i></button>
 				</div>
 			</div>
 		</div>

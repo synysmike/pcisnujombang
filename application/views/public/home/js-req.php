@@ -35,4 +35,13 @@
 	$('.popup-image').on('click', function(event) {
 		event.preventDefault(); // Stops the link from opening in a new tab
 	});
+
+	$(document).on('click', '.org-toggle', function() {
+		var card = $(this).closest('.org-card');
+		var opening = !card.hasClass('is-open');
+
+		$('.org-card.is-open').not(card).removeClass('is-open').find('.org-toggle').text('Show more');
+		card.toggleClass('is-open', opening);
+		$(this).text(opening ? 'Show less' : 'Show more');
+	});
 </script>
