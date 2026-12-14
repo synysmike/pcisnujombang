@@ -2,13 +2,13 @@
 ============================== -->
 <div class="sidemenu-wrapper sidemenu-cart ">
 	<div class="sidemenu-content">
-		<button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
+		<button class="closeButton sideMenuCls"><i class="fas fa-times"></i></button>
 		<div class="widget woocommerce widget_shopping_cart">
 			<h3 class="widget_title">Shopping cart</h3>
 			<div class="widget_shopping_cart_content">
 				<ul class="woocommerce-mini-cart cart_list product_list_widget ">
 					<li class="woocommerce-mini-cart-item mini_cart_item">
-						<a href="#" class="remove remove_from_cart_button"><i class="far fa-times"></i></a>
+						<a href="#" class="remove remove_from_cart_button"><i class="fas fa-times"></i></a>
 						<a href="#"><img src="<?php echo base_url(); ?>assets/public/assets/img/product/product_thumb_1_1.png" alt="Cart Image">Books</a>
 						<span class="quantity">1 ×
 							<span class="woocommerce-Price-amount amount">
@@ -16,7 +16,7 @@
 						</span>
 					</li>
 					<li class="woocommerce-mini-cart-item mini_cart_item">
-						<a href="#" class="remove remove_from_cart_button"><i class="far fa-times"></i></a>
+						<a href="#" class="remove remove_from_cart_button"><i class="fas fa-times"></i></a>
 						<a href="#"><img src="<?php echo base_url(); ?>assets/public/assets/img/product/product_thumb_1_2.png" alt="Cart Image">Medicine</a>
 						<span class="quantity">1 ×
 							<span class="woocommerce-Price-amount amount">
@@ -24,7 +24,7 @@
 						</span>
 					</li>
 					<li class="woocommerce-mini-cart-item mini_cart_item">
-						<a href="#" class="remove remove_from_cart_button"><i class="far fa-times"></i></a>
+						<a href="#" class="remove remove_from_cart_button"><i class="fas fa-times"></i></a>
 						<a href="#"><img src="<?php echo base_url(); ?>assets/public/assets/img/product/product_thumb_1_3.png" alt="Cart Image">Dress</a>
 						<span class="quantity">1 ×
 							<span class="woocommerce-Price-amount amount">
@@ -32,7 +32,7 @@
 						</span>
 					</li>
 					<li class="woocommerce-mini-cart-item mini_cart_item">
-						<a href="#" class="remove remove_from_cart_button"><i class="far fa-times"></i></a>
+						<a href="#" class="remove remove_from_cart_button"><i class="fas fa-times"></i></a>
 						<a href="#"><img src="<?php echo base_url(); ?>assets/public/assets/img/product/product_thumb_1_4.png" alt="Cart Image">Chair</a>
 						<span class="quantity">1 ×
 							<span class="woocommerce-Price-amount amount">
@@ -40,7 +40,7 @@
 						</span>
 					</li>
 					<li class="woocommerce-mini-cart-item mini_cart_item">
-						<a href="#" class="remove remove_from_cart_button"><i class="far fa-times"></i></a>
+						<a href="#" class="remove remove_from_cart_button"><i class="fas fa-times"></i></a>
 						<a href="#"><img src="<?php echo base_url(); ?>assets/public/assets/img/product/product_thumb_1_5.png" alt="Cart Image">Cloths</a>
 						<span class="quantity">1 ×
 							<span class="woocommerce-Price-amount amount">
@@ -62,17 +62,17 @@
 	</div>
 </div>
 <div class="popup-search-box d-none d-lg-block">
-	<button class="searchClose"><i class="far fa-times"></i></button>
+	<button class="searchClose"><i class="fas fa-times"></i></button>
 	<form action="#">
 		<input type="text" placeholder="What are you looking for?">
-		<button type="submit"><i class="fal fa-search"></i></button>
+		<button type="submit"><i class="fas fa-search"></i></button>
 	</form>
 </div><!--==============================
     Mobile Menu
   ============================== -->
 <div class="th-menu-wrapper">
 	<div class="th-menu-area text-center">
-		<button class="th-menu-toggle"><i class="fal fa-times"></i></button>
+		<button class="th-menu-toggle"><i class="fas fa-times"></i></button>
 		<div class="mobile-logo">
 			<a href="<?php echo base_url(); ?>" class="php">PC ISNU Jombang</a>
 			<!-- <a href="index.html"><img src="<?php echo base_url(); ?>assets/public/assets/img/logo.svg" alt="Donat"></a> -->

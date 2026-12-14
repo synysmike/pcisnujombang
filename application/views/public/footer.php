@@ -73,7 +73,7 @@
 							<h3 class="widget_title">Contact Us</h3>
 							<div class="info-card">
 								<div class="box-icon">
-									<i class="fal fa-phone"></i>
+									<i class="fas fa-phone"></i>
 									<div class="bg-shape1" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 									<div class="bg-shape2" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 								</div>
@@ -84,7 +84,7 @@
 							</div>
 							<div class="info-card">
 								<div class="box-icon">
-									<i class="fal fa-envelope-open"></i>
+									<i class="fas fa-envelope-open"></i>
 									<div class="bg-shape1" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 									<div class="bg-shape2" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 								</div>
@@ -110,7 +110,7 @@
 			<div class="row justify-content-center gy-3 align-items-center">
 				<div class="col-lg-12">
 					<p class="copyright-text text-center">
-						<i class="fal fa-copyright"></i> Made with ❤️ by <a target="_blank" href="https://github.com/synysmike"> Ir.Teguh </a>on 2025.
+						<i class="fas fa-copyright"></i> Made with ❤️ by <a target="_blank" href="https://github.com/synysmike"> Ir.Teguh </a>on 2025.
 					</p>
 				</div>
 			</div>

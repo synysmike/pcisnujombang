@@ -73,7 +73,7 @@
  					</div>
  				</div>
  				<div class="th-comments-wrap " id="comment-sec">
- 					<h2 id="comment" class="blog-inner-title h4"><i class="far fa-comments"></i> Comments (03)</h2>
+ 					<h2 id="comment" class="blog-inner-title h4"><i class="fas fa-comments"></i> Comments (03)</h2>
  					<ul class="comment-list">
  						<li class="th-comment-item">
  							<div class="th-post-comment">

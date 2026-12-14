@@ -112,7 +112,7 @@
 					<div class="info-card-wrap">
 						<div class="info-card">
 							<div class="box-icon">
-								<i class="fal fa-map-marker-alt"></i>
+								<i class="fas fa-map-marker-alt"></i>
 							</div>
 							<div class="box-content">
 								<p class="box-text">Alamat Kantor</p>
@@ -121,7 +121,7 @@
 						</div>
 						<div class="info-card">
 							<div class="box-icon">
-								<i class="fal fa-phone"></i>
+								<i class="fas fa-phone"></i>
 							</div>
 							<div class="box-content">
 								<p class="box-text">Kontak Admin</p>
@@ -130,7 +130,7 @@
 						</div>
 						<div class="info-card">
 							<div class="box-icon">
-								<i class="fal fa-envelope-open"></i>
+								<i class="fas fa-envelope-open"></i>
 							</div>
 							<div class="box-content">
 								<p class="box-text">Email Kantor</p>
@@ -180,7 +180,7 @@
 								<li><a href="<?php echo site_url('logout'); ?>">Logout</a></li>
 							<?php else: ?>
 								<li>
-									<a href="<?php echo base_url('registrasi'); ?>" class="th-btn style2"><span class="btn-icon"><i class="far fa-plus"></i></span><span class="btn-text">Registrasi Anggota</span></a>
+									<a href="<?php echo base_url('registrasi'); ?>" class="th-btn style2"><span class="btn-icon"><i class="fas fa-plus"></i></span><span class="btn-text">Registrasi Anggota</span></a>
 								</li>
 							<?php endif; ?>
 						</ul>
@@ -188,12 +188,12 @@
 					<!-- <p class="header-notice"><img class="me-1" src="<?php echo base_url(); ?>assets/public/assets/img/icon/heart-icon.svg" alt="img">Are you ready to help them? Let’s become a volunteers...</p> -->
 				</div>
 				<div class="header-button">
-					<!-- <button type="button" class="icon-btn style2 searchBoxToggler d-lg-block d-none"><i class="far fa-search"></i></button> -->
+					<!-- <button type="button" class="icon-btn style2 searchBoxToggler d-lg-block d-none"><i class="fas fa-search"></i></button> -->
 					<!-- <button type="button" class="icon-btn sideMenuToggler">
 						<span class="badge">5</span>
-						<i class="fa-regular fa-cart-shopping"></i>
+						<i class="fa-solid fa-cart-shopping"></i>
 					</button> -->
-					<button type="button" class="icon-btn th-menu-toggle d-lg-none"><i class="far fa-bars"></i></button>
+					<button type="button" class="icon-btn th-menu-toggle d-lg-none"><i class="fas fa-bars"></i></button>
 				</div>
 			</div>
 		</div>

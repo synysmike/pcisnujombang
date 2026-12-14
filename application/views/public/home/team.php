@@ -17,7 +17,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -43,7 +43,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -69,7 +69,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -95,7 +95,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -121,7 +121,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -147,7 +147,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -173,7 +173,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -199,7 +199,7 @@
 								</div>
 								<div class="team-social-hover">
 									<a href="#" class="team-social-hover_btn">
-										<i class="far fa-plus"></i>
+										<i class="fas fa-plus"></i>
 									</a>
 									<div class="th-social">
 										<a target="_blank" href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
@@ -218,8 +218,8 @@
 
 				</div>
 			</div>
-			<button data-slider-prev="#teamSlider1" class="slider-arrow slider-prev"><i class="far fa-arrow-left"></i></button>
-			<button data-slider-next="#teamSlider1" class="slider-arrow slider-next"><i class="far fa-arrow-right"></i></button>
+			<button data-slider-prev="#teamSlider1" class="slider-arrow slider-prev"><i class="fas fa-arrow-left"></i></button>
+			<button data-slider-next="#teamSlider1" class="slider-arrow slider-next"><i class="fas fa-arrow-right"></i></button>
 		</div>
 	</div>
 </section>

@@ -135,8 +135,8 @@
 
 					if (Array.isArray(data) && data.length > 0) {
 						// Update comment count
-						comm.html(`<i class="far fa-comments"></i> Comments (${data.length})`);
-						commentCount.html(`<i class="far fa-comments"></i> Comments (${data.length})`);
+						comm.html(`<i class="fas fa-comments"></i> Comments (${data.length})`);
+						commentCount.html(`<i class="fas fa-comments"></i> Comments (${data.length})`);
 
 						// Clear previous comments
 						commentList.html('');
@@ -195,8 +195,8 @@
 						});
 					} else {
 						// No comments found
-						comm.html(`<i class="far fa-comments"></i> Comments (0)`);
-						commentCount.html('<i class="far fa-comments"></i> Comments (0)');
+						comm.html(`<i class="fas fa-comments"></i> Comments (0)`);
+						commentCount.html('<i class="fas fa-comments"></i> Comments (0)');
 						commentList.html('<p>No comments found.</p>');
 					}
 				}

@@ -128,7 +128,7 @@
 		</div>
 
 		<div class="text-center org-more">
-			<a href="<?= base_url('/anggota/get_struktur') ?>" class="th-btn">Lihat Selengkapnya <i class="fas fa-arrow-up-right ms-2"></i></a>
+			<a href="<?= base_url('/anggota/get_struktur') ?>" class="th-btn">Lihat Selengkapnya <i class="fas fa-arrow-right"></i></a>
 		</div>
 	</div>
 </section>

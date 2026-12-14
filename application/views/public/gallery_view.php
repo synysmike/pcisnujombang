@@ -7,8 +7,7 @@
 						<div class="gallery-img">
 							<img src="<?= base_url('assets/images/galeri/' . $item->file) ?>" alt="<?= htmlspecialchars($item->judul) ?>">
 							<a href="<?= base_url('assets/images/galeri/' . $item->file) ?>" class="icon-btn popup-image">
-								<i class="fas fa-eye">
-								</i>
+								<i class="fas fa-eye"></i>
 							</a>
 						</div>
 					</div>

@@ -10,8 +10,8 @@
 					<!-- Dynamically injected slides will go here -->
 				</div>
 			</div>
-			<button data-slider-prev="#blogSlider1" class="slider-arrow slider-prev"><i class="far fa-arrow-left"></i></button>
-			<button data-slider-next="#blogSlider1" class="slider-arrow slider-next"><i class="far fa-arrow-right"></i></button>
+			<button data-slider-prev="#blogSlider1" class="slider-arrow slider-prev"><i class="fas fa-arrow-left"></i></button>
+			<button data-slider-next="#blogSlider1" class="slider-arrow slider-next"><i class="fas fa-arrow-right"></i></button>
 		</div>
 	</div>
 </section>

@@ -224,8 +224,7 @@
                         <h3 class="project-title"><a href="#" target:"_blank">${item.judul}</a></h3>
                         <p class="project-subtitle">${item.ket}</p>
 						<a href="<?= base_url('assets/images/galeri/') ?>${item.file}" class="icon-btn popup-image">
-								<i class="fas fa-eye">
-								</i>
+								<i class="fas fa-eye"></i>
 							</a>
                     </div>
                 </div>
