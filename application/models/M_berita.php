@@ -23,6 +23,8 @@ class M_berita extends CI_Model
 		$this->db->from('r_berita');
 		$this->db->join('m_kategori', 'r_berita.id_kat = m_kategori.id');
 		$this->db->where('r_berita.soft_deletes IS NULL');
+		$this->db->order_by('r_berita.tgl', 'DESC');
+		$this->db->order_by('r_berita.id', 'DESC');
 		$query = $this->db->get();
 		return $query->result();
 	}

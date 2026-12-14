@@ -5,16 +5,7 @@
 			<h2 class="sec-title">Berita dan Artikel Terbaru kami</h2>
 		</div>
 		<div class="slider-area">
-			<div class="swiper th-slider has-shadow" id="blogSlider1" data-slider-options='{
-                "breakpoints": {
-                    "0": {"slidesPerView": 1},
-                    "576": {"slidesPerView": 1},
-                    "768": {"slidesPerView": 2},
-                    "992": {"slidesPerView": 2},
-                    "1200": {"slidesPerView": 3}
-                },
-                "autoHeight": true
-            }'>
+			<div class="swiper has-shadow" id="blogSlider1">
 				<div class="swiper-wrapper">
 					<!-- Dynamically injected slides will go here -->
 				</div>

@@ -68,7 +68,7 @@
 			.then(response => response.json())
 			.then(data => {
 				// Select the <div class="swiper-wrapper"> directly under slider-area
-				const sliderWrapper = document.querySelector('.slider-area .swiper-wrapper');
+				const sliderWrapper = document.querySelector('#blogSlider1 .swiper-wrapper');
 
 				// Clear any existing slides (if any)
 				sliderWrapper.innerHTML = '';
@@ -107,6 +107,11 @@
 				});
 
 				// Reinitialize Swiper after slides are injected
+				const blogSlider = document.querySelector('#blogSlider1');
+				if (blogSlider && blogSlider.swiper) {
+					blogSlider.swiper.destroy(true, true);
+				}
+
 				new Swiper('#blogSlider1', {
 					breakpoints: {
 						0: {
@@ -126,10 +131,12 @@
 						}
 					},
 					autoHeight: true,
-					loop: true,
+					loop: false,
+					autoplay: false,
+					allowTouchMove: false,
 					navigation: {
-						nextEl: '.slider-next',
-						prevEl: '.slider-prev'
+						nextEl: '[data-slider-next="#blogSlider1"]',
+						prevEl: '[data-slider-prev="#blogSlider1"]'
 					}
 				});
 			})
