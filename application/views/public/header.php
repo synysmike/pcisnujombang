@@ -1,12 +1,109 @@
+<style>
+	.header-default .menu-top {
+		padding: 16px 0 10px;
+	}
+
+	.header-default .menu-top .menu-top-row {
+		align-items: center;
+		flex-wrap: nowrap;
+	}
+
+	.header-default .menu-top .header-logo a {
+		gap: 14px;
+	}
+
+	.header-default .menu-top #logoImage {
+		width: 72px;
+		height: auto;
+	}
+
+	.header-default .menu-top #title {
+		margin: 0;
+		max-width: 150px;
+		font-family: var(--title-font);
+		font-size: 22px;
+		font-weight: 800;
+		line-height: 1.2;
+		text-align: left;
+		color: var(--title-color);
+	}
+
+	.header-default .menu-top .info-card-wrap {
+		gap: 0;
+		align-items: center;
+	}
+
+	.header-default .menu-top .info-card-wrap .info-card {
+		align-items: center;
+		gap: 12px;
+		margin: 0;
+		padding: 0 22px;
+		border-left: 1px solid var(--th-border-color);
+	}
+
+	.header-default .menu-top .info-card-wrap .info-card:first-child {
+		padding-left: 8px;
+		border-left: 0;
+	}
+
+	.header-default .menu-top .info-card .box-icon {
+		width: 46px;
+		height: 46px;
+		line-height: 46px;
+		border-radius: 50%;
+		background: var(--theme-color);
+		color: var(--white-color);
+		font-size: 16px;
+	}
+
+	.header-default .menu-top .info-card .box-content {
+		min-width: 0;
+	}
+
+	.header-default .menu-top .info-card .box-text {
+		margin: 0 0 2px;
+		font-size: 13px;
+		line-height: 1.3;
+	}
+
+	.header-default .menu-top .info-card .box-title {
+		margin: 0;
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 1.3;
+	}
+
+	.header-default .menu-top .info-card .box-title a {
+		color: var(--title-color);
+	}
+
+	.header-default .menu-top .info-card .box-title a:hover {
+		color: var(--theme-color);
+	}
+
+	@media (max-width: 1199px) {
+		.header-default .menu-top .info-card-wrap .info-card {
+			padding: 0 12px;
+		}
+
+		.header-default .menu-top .info-card .box-title {
+			font-size: 14px;
+		}
+
+		.header-default .menu-top #title {
+			font-size: 18px;
+		}
+	}
+</style>
 <header class="th-header header-default onepage-nav">
 	<div class="menu-top">
 		<div class="container">
-			<div class="row justify-content-center justify-content-lg-between align-items-center gy-2">
+			<div class="row menu-top-row justify-content-between align-items-center">
 				<div class="col-auto d-none d-lg-block">
-					<div class="header-logo text-center">
-						<a href="<?php echo base_url(); ?>" class="d-flex flex-column align-items-center">
-							<img id="logoImage" width="100" src="<?php echo base_url(); ?>assets/public/assets/img/logo.svg" alt="Donat">
-							<h5 id="title" class="mt-2">PC ISNU Jombang</h5>
+					<div class="header-logo">
+						<a href="<?php echo base_url(); ?>" class="d-flex align-items-center">
+							<img id="logoImage" width="72" src="<?php echo base_url(); ?>assets/public/assets/img/logo.svg" alt="PC ISNU Jombang">
+							<h5 id="title">PC ISNU Jombang</h5>
 						</a>
 					</div>
 				</div>
@@ -16,33 +113,27 @@
 						<div class="info-card">
 							<div class="box-icon">
 								<i class="fal fa-map-marker-alt"></i>
-								<div class="bg-shape1" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
-								<div class="bg-shape2" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 							</div>
 							<div class="box-content">
-								<p class="box-text">Alamat Kantor :</p>
+								<p class="box-text">Alamat Kantor</p>
 								<h4 id="text_alamat" class="box-title"><a target="_blank" id="url_alamat" href="https://www.google.com/maps">Jombang, Indonesia</a></h4>
 							</div>
 						</div>
 						<div class="info-card">
 							<div class="box-icon">
 								<i class="fal fa-phone"></i>
-								<div class="bg-shape1" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
-								<div class="bg-shape2" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 							</div>
 							<div class="box-content">
-								<p class="box-text">Kontak Admin:</p>
+								<p class="box-text">Kontak Admin</p>
 								<h4 id="text_kontak" class="box-title"><a target="_blank" id="url_kontak" href="https://wa.me/6281332444088">Teguh : 081332444088</a></h4>
 							</div>
 						</div>
 						<div class="info-card">
 							<div class="box-icon">
 								<i class="fal fa-envelope-open"></i>
-								<div class="bg-shape1" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
-								<div class="bg-shape2" data-mask-src="<?php echo base_url(); ?>assets/public/assets/img/shape/info_card_icon_bg_shape_1_1.png"></div>
 							</div>
 							<div class="box-content">
-								<p class="box-text">Email Kantor:</p>
+								<p class="box-text">Email Kantor</p>
 								<h4 id="text_email" class="box-title"><a target="_blank" id="url_email" href="mailto:irteguh95@hmail.com">irteguh95@hmail.com</a></h4>
 							</div>
 						</div>
